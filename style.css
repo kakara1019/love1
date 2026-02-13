@@ -1,0 +1,81 @@
+/* Page background */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background: #fdecef;
+}
+
+/* Centering */
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 30px;
+  padding: 50px 40px;
+  text-align: center;
+  width: 420px;
+  max-width: 90%;
+  box-shadow: 0 20px 50px rgba(255, 105, 135, 0.25);
+}
+
+/* Icon */
+.icon {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+/* Heading */
+h1 {
+  color: #333;
+  font-size: 28px;
+  line-height: 1.3;
+  margin-bottom: 35px;
+}
+
+/* Buttons */
+.buttons {
+  position: relative;
+  height: 70px;
+}
+
+button {
+  border: none;
+  border-radius: 18px;
+  padding: 14px 28px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Yes button */
+.yes {
+  background: #f04c73;
+  color: white;
+  box-shadow: 0 10px 20px rgba(240, 76, 115, 0.35);
+}
+
+.yes:hover {
+  transform: translateY(-2px) scale(1.05);
+}
+
+/* No button */
+.no {
+  background: #f1f1f1;
+  color: #333;
+  position: absolute;
+  left: 200px;
+}
+
+/* Hint text */
+.hint {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #f04c73;
+}

@@ -1,0 +1,62 @@
+<!--<!DOCTYPE>
+<html>
+    <head>
+        <title>MY ABHI</title>
+        <link rel="stylesheet" href="cssval.css">
+
+    </head>
+    <body>
+        <h3> ABHI WILL YOU BE MY VALENTINE?? </h3>
+        <button onclick="submit" </button>
+
+
+
+
+    </body>
+
+
+
+
+</html>-->
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <title>Be My Valentine 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+    <div class="card">
+
+      
+
+      <h1>ABHI you are the <b>best</b><br>thing happened </h1>
+
+      <div class="buttons">
+        <p> YOU LOVE ME?</p>
+        <a href="love.mp4" target="_blank">
+          <button class="yes">Yes 💖</button>
+        </a>
+        <button class="no" id="noBtn">No</button>
+      </div>
+
+      <p class="hint">CHOOSE WISELY!!</p>
+
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 180;
+      const y = Math.random() * 40;
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+  </script>
+
+</body>
+</html>
